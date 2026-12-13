@@ -10,7 +10,70 @@
   <rights>All rights reserved 2026, BI1MXY</rights>
   <subtitle>体谅、忠诚、进取、友爱、适度、爱国</subtitle>
   <title>麦香鱼的无线电小屋</title>
-  <updated>2026-12-09T15:40:48.000Z</updated>
+  <updated>2026-12-13T13:56:25.000Z</updated>
+  <entry>
+    <author>
+      <name>BI1MXY</name>
+    </author>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="天线" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/%E5%A4%A9%E7%BA%BF/"/>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="天线" scheme="https://bi1mxy.github.io/tags/%E5%A4%A9%E7%BA%BF/"/>
+    <category term="UV段" scheme="https://bi1mxy.github.io/tags/UV%E6%AE%B5/"/>
+    <content>
+      <![CDATA[<p>对于刚拿到业余电台操作证书的爱好者来说，VHF（甚高频，30-300MHz）和UHF（超高频，300MHz-3GHz）频段通常是最先接触的。这两个频段对应着2米波段（144MHz）和70厘米波段（430MHz），也就是我们常说的UV段。选择一根合适的天线，能让你的通联体验产生天壤之别。</p><p>接下来的几篇文章，来介绍一下UV段的天线。</p><h1 id="145-MHz-高增益-5-8-波长移动天线"><a href="#145-MHz-高增益-5-8-波长移动天线" class="headerlink" title="145 MHz 高增益 5&#x2F;8 波长移动天线"></a>145 MHz 高增益 5&#x2F;8 波长移动天线</h1><p><img src="/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/1.jpg" alt="图片"></p><p>标准的四分之一波长的鞭装天线结构简单，但辐射高度偏高（30-40°）。而5&#x2F;8波长天线，将辐射角波瓣压缩至距地平线约15°，适合地波传播，增益约为3.5 dB。用于车台通联，行驶时没有通联死角。</p><h1 id="三单元433MHz八木天线"><a href="#三单元433MHz八木天线" class="headerlink" title="三单元433MHz八木天线"></a>三单元433MHz八木天线</h1><p><img src="/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/2.jpg" alt="图片"></p><p>上述设计基于业余无线电爱好者和天线实验者经过验证的尺寸。其几何结构专门针对接近433 MHz的70厘米UHF频段进行了优化。</p><p>标准鞭状天线几乎向各个方向辐射。这对本地通信来说没问题，但需要聚焦信号路径时会浪费能量。</p><p>八木天线将射频能量集中在一个方向。这带来了若干优势：</p><ul><li>增加传输距离</li><li>更好的接收灵敏度</li><li>减少来自不受欢迎方向的干扰</li><li>信噪比的提升</li><li>点对点通信的更高效率</li></ul><h1 id="G5RV原理设计的145MHz天线"><a href="#G5RV原理设计的145MHz天线" class="headerlink" title="G5RV原理设计的145MHz天线"></a>G5RV原理设计的145MHz天线</h1><p><img src="/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/3.jpg" alt="图片"></p><p>G5RV天线已经被讨论了几十年，因此重复其理论几乎没有意义。相反，该项目关注的是较少见的方向——将经典的G5RV概念改编为约145 MHz左右2米业余无线电频段的运行。</p><p>与许多多频段天线不同，G5RV 2米天线并非设计为其最高工作频率下的传统半波偶极天线。在这种配置下，天线表现为3λ&#x2F;2中心馈电系统。这个细节改变了匹配要求。</p><p>在145 MHz频率上工作时，匹配段使用360毫米长的标准300欧姆电视双引脚。带有开孔窗的黑色穿孔类型更受青睐，因为它通常能产生更稳定的电气特性和更低的损耗。</p><p>如果使用普通实心电视双线，必须考虑缩短因子。根据电缆类型，系数通常在0.8到0.9之间。忽略这一修正会在VHF频率下明显发生共振变化。</p><h1 id="2米波段的三单元细长定向天线"><a href="#2米波段的三单元细长定向天线" class="headerlink" title="2米波段的三单元细长定向天线"></a>2米波段的三单元细长定向天线</h1><p><img src="/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/4.jpg" alt="图片"></p><p>Slim Jim天线多年来一直深受业余无线电爱好者的欢迎。它提供低角度辐射模式、结构简单以及在VHF和UHF通信中表现出色的性能。定向型Slim Jim天线在熟悉的设计基础上更进一步，增加了反射器和导向元件，帮助将信号聚焦到一个方向。</p><p>与传统八木天线相比，定向Slim Jim天线保持了更紧凑的垂直轮廓，同时仍能提供聚焦的传输特性。它还保持了Slim Jim天线著名的强局部覆盖和低角度辐射模式。</p><h1 id="VHF弹弓天线"><a href="#VHF弹弓天线" class="headerlink" title="VHF弹弓天线"></a>VHF弹弓天线</h1><p><img src="/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/5.jpg" alt="图片"></p><p>在业余无线电领域，追求尺寸与性能的完美平衡常常促使创新设计诞生。其中一款亮点是VHF弹弓天线。该天线以“U”形几何形状为特征，是莫克森天线或改良偶极天线的变体，专为甚高频频谱设计。其名称来源于独特的直立臂形似弹弓，但其用途更为技术性：为144-148 MHz频段提供定向、低噪声的信号。</p><h1 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h1><p>天线没有绝对的“最好”，只有“最合适”。这五款天线代表了UV段几种典型的解决思路：高增益全向用5&#x2F;8波长，定向远距离用八木，DIY乐趣可以尝试G5RV的移植思路，紧凑高性能有Slim Jim的变体，而弹弓天线则告诉我们——创新往往来自于对经典结构的重新思考。</p><p>对于刚拿到执照的朋友，我的建议是：先从最基础的天线开始，比如一根标准的GP天线或偶极天线，把它装好、调好，理解它的辐射特性和架设要求。等你对它有了切身体会，再根据自己的通联需求——是想打更远的距离、还是想覆盖更广的方向——去尝试上述更有针对性的设计。天线实验的乐趣，正在于每一次调整和对比中获得的那些“原来如此”的瞬间。</p><p>你在UV段用过哪款让你印象深刻的天线？欢迎在评论区分享你的架设故事和通联记录！</p><p>73！</p>]]>
+    </content>
+    <id>https://bi1mxy.github.io/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/</id>
+    <link href="https://bi1mxy.github.io/2026/12/13/35-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%A4%A9%E7%BA%BF%E5%88%86%E4%BA%AB--VHF%EF%BC%8FUHF%E7%AF%87%EF%BC%881%EF%BC%89/"/>
+    <published>2026-12-13T13:56:25.000Z</published>
+    <summary>
+      <![CDATA[<p>对于刚拿到业余电台操作证书的爱好者来说，VHF（甚高频，30-300MHz）和UHF（超高频，300MHz-3GHz）频段通常是最先接触的。这两个频段对应着2米波段（144MHz）和70厘米波段（430MHz），也就是我们常说的UV段。选择一根合适的天线，能让你的通联体验产]]>
+    </summary>
+    <title>业余无线电天线分享--VHF/UHF篇（1）</title>
+    <updated>2026-12-13T13:56:25.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>BI1MXY</name>
+    </author>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="天线" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/%E5%A4%A9%E7%BA%BF/"/>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="天线" scheme="https://bi1mxy.github.io/tags/%E5%A4%A9%E7%BA%BF/"/>
+    <content>
+      <![CDATA[<p>正如许多人可能已经知道的，这款天线的全名是八木宇田天线。</p><h1 id="名称的由来"><a href="#名称的由来" class="headerlink" title="名称的由来"></a>名称的由来</h1><p>这个名称的起源源自两位日本发明家的姓氏，他们在1920年代初首次设计了这款天线。</p><p>这两位发明者分别是日本东北大学的八木秀次（1886-1976）和宇田伸太郎（1896-1976）。</p><p>并非所有人都知道的是，这种天线的最初构想必须归功于宇田慎太郎（八木的助理教授），他于1926年在日本东北大学的《日本原子机联合会》中首次描述了这种天线。</p><p><img src="/2026/12/13/34-%E5%85%AB%E6%9C%A8%E5%A4%A9%E7%BA%BF%E5%B0%8F%E6%95%85%E4%BA%8B/1.png" alt="图片"></p><p><img src="/2026/12/13/34-%E5%85%AB%E6%9C%A8%E5%A4%A9%E7%BA%BF%E5%B0%8F%E6%95%85%E4%BA%8B/2.jpg" alt="图片"></p><p><img src="/2026/12/13/34-%E5%85%AB%E6%9C%A8%E5%A4%A9%E7%BA%BF%E5%B0%8F%E6%95%85%E4%BA%8B/3.jpg" alt="图片"></p><h1 id="专利与荣誉"><a href="#专利与荣誉" class="headerlink" title="专利与荣誉"></a>专利与荣誉</h1><p>曾在英国、美国和德国工作的八木秀嗣在日本和美国申请了新天线的专利。</p><p>日本专利于1926年立即颁发，编号为69115号，而美国专利号1,860,123于1926年申请，后来于1932年颁发。</p><p>虽然日本专利被正确归属于两位发明人，但美国专利则归八木博士所有。</p><p>八木博士因这项发明被日本专利局列为十大日本伟大发明家之一，并于1946年担任日本业余无线电联盟（JARL）主席。</p><h1 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h1><p>虽然没人能告诉我们作者应该归功于八木教授多少，但我们肯定应该通过始终称呼它为八木宇田来确定正确的作者身份。</p>]]>
+    </content>
+    <id>https://bi1mxy.github.io/2026/12/13/34-%E5%85%AB%E6%9C%A8%E5%A4%A9%E7%BA%BF%E5%B0%8F%E6%95%85%E4%BA%8B/</id>
+    <link href="https://bi1mxy.github.io/2026/12/13/34-%E5%85%AB%E6%9C%A8%E5%A4%A9%E7%BA%BF%E5%B0%8F%E6%95%85%E4%BA%8B/"/>
+    <published>2026-12-13T13:36:08.000Z</published>
+    <summary>
+      <![CDATA[<p>正如许多人可能已经知道的，这款天线的全名是八木宇田天线。</p>
+<h1 id="名称的由来"><a href="#名称的由来" class="headerlink"]]>
+    </summary>
+    <title>八木天线小故事</title>
+    <updated>2026-12-13T13:36:08.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>BI1MXY</name>
+    </author>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="圈子文化" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/%E5%9C%88%E5%AD%90%E6%96%87%E5%8C%96/"/>
+    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
+    <category term="圈子文化" scheme="https://bi1mxy.github.io/tags/%E5%9C%88%E5%AD%90%E6%96%87%E5%8C%96/"/>
+    <content>
+      <![CDATA[<p>业余无线电圈内似乎有一套“鄙视链”，老玩家们把它当作一种自嘲的玩笑，用来调侃不同玩法之间的“互相看不起”。总觉得自己喜欢的才是“正统”，别人的都是“歪门邪道”。</p><p><img src="/2026/12/13/33-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%9C%88%E5%AD%90%E7%9A%84%E2%80%9C%E9%84%99%E8%A7%86%E9%93%BE%E2%80%9D/1.png" alt="图片"></p><p>这张图里的各派都有自己的“鄙视理由”，核心矛盾在于对“业余无线电精神”的不同理解。</p><h1 id="玩法鄙视链"><a href="#玩法鄙视链" class="headerlink" title="玩法鄙视链"></a>玩法鄙视链</h1><h2 id="顶级掠食者：高阶-传统派"><a href="#顶级掠食者：高阶-传统派" class="headerlink" title="顶级掠食者：高阶&#x2F;传统派"></a>顶级掠食者：高阶&#x2F;传统派</h2><p>位于顶端的是玩CW（莫尔斯电码）、短波通联（DX）、甚至自己DIY电台设备的玩家。他们认为自己才真正传承了“业余无线电精神”的衣钵，鄙视一切依赖电脑和网络的玩法。</p><h2 id="傲慢的中坚：传统通信-比赛-卡片派"><a href="#傲慢的中坚：传统通信-比赛-卡片派" class="headerlink" title="傲慢的中坚：传统通信&#x2F;比赛&#x2F;卡片派"></a>傲慢的中坚：传统通信&#x2F;比赛&#x2F;卡片派</h2><p>这类玩家是短波上的常客，热衷于追“稀有台”、参加比赛、收集来自世界各地的通联卡片（QSL卡）。他们看不起玩UV段本地通联的，觉得那只是“车腿”，没有技术含量。</p><h2 id="新兴的“异类”：数字模式派"><a href="#新兴的“异类”：数字模式派" class="headerlink" title="新兴的“异类”：数字模式派"></a>新兴的“异类”：数字模式派</h2><p>FT8是这类玩家的代表，所有通联几乎都由电脑自动完成。他们享受的是用微弱的信号也能完成远距离通信的“科技感”，但在传统派看来，这完全失去了人与人沟通的乐趣，是“机器与机器的通联”。</p><h2 id="庞大的基层：本地通联-聊天派"><a href="#庞大的基层：本地通联-聊天派" class="headerlink" title="庞大的基层：本地通联&#x2F;聊天派"></a>庞大的基层：本地通联&#x2F;聊天派</h2><p>这是大多数爱好者所在的群体。他们使用VHF&#x2F;UHF频段的手台或车台，通过本地中继台和朋友们聊天。虽然常被短波玩家称为“车腿”或“嚼碎布”，但他们享受着无线电带来的最直接的社交乐趣。</p><h2 id="鄙视链底端：公网融合派"><a href="#鄙视链底端：公网融合派" class="headerlink" title="鄙视链底端：公网融合派"></a>鄙视链底端：公网融合派</h2><p>MMDVM（多模式数字语音调制解调器）是这类玩法的核心，简单说，就是用对讲机连接互联网进行全球通话。这被“纯电波”玩家嘲讽为“伪火腿”，认为这直接违背了无线电利用“电波”通信的本质。</p><h1 id="不止是玩法，硬件和身份也在“链”上"><a href="#不止是玩法，硬件和身份也在“链”上" class="headerlink" title="不止是玩法，硬件和身份也在“链”上"></a>不止是玩法，硬件和身份也在“链”上</h1><p>除了玩法，一些“硬指标”也构成了“鄙视”的依据：</p><h2 id="设备鄙视链"><a href="#设备鄙视链" class="headerlink" title="设备鄙视链"></a>设备鄙视链</h2><p>设备品牌和价格也是一大因素。玩Moto、Icom、八重洲等进口高端机的，常常看不起玩宝锋、泉盛等国产平价机的，认为后者设备指标差（如谐波干扰大）、做工不够精致等。</p><h2 id="身份鄙视链"><a href="#身份鄙视链" class="headerlink" title="身份鄙视链"></a>身份鄙视链</h2><p>有执照、有呼号的“火腿” 鄙视 没有执照的黑台用户“香肠”；老HAM 可能鄙视 新HAM，觉得他们不够专业；甚至呼号位数更短（代表入圈早）的，也产生一种莫名的优越感。</p><h2 id="等级鄙视链"><a href="#等级鄙视链" class="headerlink" title="等级鄙视链"></a>等级鄙视链</h2><p>在我国，业余电台操作证分为A、B、C三类，等级越高，权限越大（尤其体现在短波大功率上）。因此，有少部分人持着“我级别高，我更厉害”的心态，尽管技术等级并不完全等同于实际水平。</p><h1 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h1><p>调侃归调侃，绝大多数理性的爱好者都把这看作圈内笑话。</p><p>无论你在链的哪一层，大多是从一部简单便宜的手台（如宝锋UV-5R或者泉盛UV-K5&#x2F;6），从本地中继的“喂，有人吗？”开始的。</p><p>鄙视链的每一环，其实都代表着无线电这个爱好的一个侧面：有人爱钻研技术，有人爱追逐远方的信号，有人只图和朋友聊聊天。</p><p>这些乐趣没有高下之分，就像那位老HAM说的，“玩也要认真的玩，找到适合自己的，玩出个模样来就好”。</p><p>欢迎新HAM的加入，去了解业余无线电圈子的更多知识与乐趣。</p><p>73！</p>]]>
+    </content>
+    <id>https://bi1mxy.github.io/2026/12/13/33-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%9C%88%E5%AD%90%E7%9A%84%E2%80%9C%E9%84%99%E8%A7%86%E9%93%BE%E2%80%9D/</id>
+    <link href="https://bi1mxy.github.io/2026/12/13/33-%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5%E5%9C%88%E5%AD%90%E7%9A%84%E2%80%9C%E9%84%99%E8%A7%86%E9%93%BE%E2%80%9D/"/>
+    <published>2026-12-13T13:29:37.000Z</published>
+    <summary>
+      <![CDATA[<p>业余无线电圈内似乎有一套“鄙视链”，老玩家们把它当作一种自嘲的玩笑，用来调侃不同玩法之间的“互相看不起”。总觉得自己喜欢的才是“正统”，别人的都是“歪门邪道”。</p>
+<p><img]]>
+    </summary>
+    <title>业余无线电圈子的“鄙视链”</title>
+    <updated>2026-12-13T13:29:37.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>BI1MXY</name>
@@ -358,67 +421,5 @@
     </summary>
     <title>什么是SWL识别号以及如何注册？</title>
     <updated>2026-02-01T12:59:43.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>BI1MXY</name>
-    </author>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="QSL卡片" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/QSL%E5%8D%A1%E7%89%87/"/>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="QSL卡片" scheme="https://bi1mxy.github.io/tags/QSL%E5%8D%A1%E7%89%87/"/>
-    <content>
-      <![CDATA[<p><img src="/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/cover.png" alt="图片"></p><p>“北京时间”，是首都北京所在的东八区区时，但“北京时间”并非出自北京，一开始它产生在上海的徐家汇观象台，20世纪60年代，中国在陕西省筹建了专用的授时机构，也就是现在的中国科学院国家授时中心。</p><p><img src="/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/1.jpg" alt="图片" title="国家授时中心正门-位于陕西西安"></p><p>在这里，安放着中国自主研制的铯原子喷泉钟，是世界上目前在应用的最先进的计时设备，在连续运行6000万年后，它积累的误差也不大于1秒。如此高精度的计时设备，不仅仅是为了计时，还为金融交易、卫星导航和科学研究提供了必要的技术支持。</p><p><img src="/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/2.jpg" alt="图片"></p><p>之所以选择这里建设国家授时中心，是因为我国幅员辽阔，东西相跨 5 个时区，而西安位于中国腹地，是国土的几何中心之一，从这里发出的标准时间信号能够更好地覆盖全国。而且我国统一使用北京时间作为标准时间，授时台建在西安有利于各地区接收授时信号，方便不同地区的联系和协调。另外这里远离东南沿海，地质构造相对稳定，能够提高授时系统的安全性和稳定性。</p><p><img src="/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/3.jpg" alt="图片"></p><p>授时中心每天在4个频率发送标准时间（如下图所示），在任意频率接收整点播报信息，并将相关信息发送至<a href="mailto:&#99;&#x68;&#49;&#49;&#55;&#64;&#x6e;&#x74;&#x73;&#x63;&#x2e;&#97;&#99;&#46;&#x63;&#x6e;">ch117@ntsc.ac.cn</a>，就可以收到NTSC的QSL卡片了。</p><p><img src="/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/4.jpg" alt="图片"></p><p>需要发送的信息如下：</p><ul><li>收听日期：202X年XX月XX日</li><li>北京时间：XX–XX</li><li>使用频率：4个频率任意一个</li><li>使用设备：可以是短波设备，也可以是收音机</li><li>天 线：原机拉杆天线或自己架设的天线</li><li>接收内容：这里是关键信息，将你收听到的内容写在这里，会在整点前几分钟播报，请注意收听。</li><li>收听存在的主要问题：室内收听，信号稳定，背噪略大等等</li><li>邮件中还要注明你的收件地址</li><li>可以分4个频率分别收听，我现在只有5MHz的</li><li>等待一段时间之后，你就会收到回卡啦。</li></ul><p><a href="http://www.ntsc.ac.cn/">http://www.ntsc.ac.cn/</a> 这是授时中心官方网址，有兴趣的可以访问了解。</p><p>还没有这个卡片的爱好者们赶紧动手收藏吧。</p><p>另外，大家知道和北京时间最接近的城市是哪个城市吗？</p><p>73！</p>]]>
-    </content>
-    <id>https://bi1mxy.github.io/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/</id>
-    <link href="https://bi1mxy.github.io/2026/02/01/15-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%8E%88%E6%97%B6%E4%B8%AD%E5%BF%83%E7%9A%84QSL%E5%8D%A1%E7%89%87/"/>
-    <published>2026-02-01T12:36:28.000Z</published>
-    <summary>
-      <![CDATA[<p><img]]>
-    </summary>
-    <title>如何获得国家授时中心的QSL卡片</title>
-    <updated>2026-02-01T12:36:28.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>BI1MXY</name>
-    </author>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="QSL卡片" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/QSL%E5%8D%A1%E7%89%87/"/>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="QSL卡片" scheme="https://bi1mxy.github.io/tags/QSL%E5%8D%A1%E7%89%87/"/>
-    <content>
-      <![CDATA[<p>QSL 卡片是业余无线电通信中，用来确认两个电台之间联络或收听的凭证卡片。“QSL” 在业余无线电通信的Q简语中代表“我确认收妥” “给收据” 的意思。当两个业余电台完成一次联络后，双方会通过交换 QSL 卡片来证实这次通信。</p><p>QSL 卡片的尺寸一般为：长 14～15cm，宽 9～10cm，类似于明信片的大小，并采用双面印刷，正面为图案设计，背面为通联信息，通常包括双方呼号、联络日期和时间（一般采用 UTC，即协调世界时）、联络频率、通信方式（如 SSB 、CW 、FM ）和信号报告等内容，而正面则是爱好者自由发挥设计灵感的地方，除了一些地标性建筑或自然风光外，还可以使用自己喜欢的内容，并附上ITU和CQ分区等信息。</p><p>在互联网尚未普及的年代，QSL卡片是验证无线电通联的唯一凭证。爱好者们通过收集来自世界各地的卡片，证明自己的通信成就。至今，仍有许多国家业余无线电组织颁发的业余电台奖状，是以 QSL 卡片为申报凭证的，许多重要的国际业余电台竞赛也是以收到的 QSL 卡片作为评定成绩的依据。</p><p>收发卡片有很多方式，可以直接邮寄到对方地址（如果对方注册了<a href="http://qrz.com,就可以通过呼号查询相关信息),也可以邮寄到对方卡片管理局,在ham面对面交流时,可以进行eye-ball/">http://QRZ.com，就可以通过呼号查询相关信息），也可以邮寄到对方卡片管理局，在HAM面对面交流时，可以进行eye-ball</a> QSO，也就是我们常说的“眼球交换”。</p><p>随着互联网的普及，也有一些电台在 QSO 时就声明只交换电子卡片（eQSL Card），所以也有必要设计好一张有个性的电子 QSL 卡以备这样的需要。但传统纸质卡片依然受到许多爱好者的青睐。毕竟，这种 tangible（可触摸）的回忆，承载的是一段段跨越千里的无线情缘。</p><p>得到尽可能多的不同国家、不同地区寄来的卡片是爱好者不懈的追求目标。由于我所在位置的限制，底噪比较严重，现在我只是通过卫星通联和FT8通联，交换了一些QSL卡片，在SSB和CW模式的通联基本为零，下一步，只能通过野架的方式，来扩大自己的通联范围，从而交换更多的卡片。</p><p>寄送和接收QSL卡片本身也是一种乐趣。想象一下，当你打开信箱，发现一张来自遥远国度的卡片，上面盖着异国的邮戳，记录着那次短暂的空中相遇，这种喜悦是电子邮件无法替代的。</p><p>如今，虽然通信手段日益发达，但业余无线电爱好者依然坚守着这份传统。每一张QSL卡片都是空中友谊的见证，讲述着电波连接你我的一段段奇妙故事。也许某一天，当你调整收音机时，也会偶然捕捉到这群“空中骑士”的信号，成为这段浪漫传统的见证者。</p><p>下面是我在Canva可画（<a href="https://www.canva.cn）上制作的QSL卡片：">https://www.canva.cn）上制作的QSL卡片：</a></p><p><img src="/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/1.jpg" alt="图片"><br><img src="/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/2.jpg" alt="图片"><br><img src="/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/3.jpg" alt="图片"><br><img src="/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/4.jpg" alt="图片"></p><p>好了，今天就聊到这，还没有自己的QSL卡片的小伙伴们赶紧动起来设计一个吧。期待与你们的通联。</p><p>73！</p>]]>
-    </content>
-    <id>https://bi1mxy.github.io/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/</id>
-    <link href="https://bi1mxy.github.io/2026/01/31/14-%E4%BB%80%E4%B9%88%E6%98%AFQSL%E5%8D%A1%E7%89%87/"/>
-    <published>2026-01-31T13:46:24.000Z</published>
-    <summary>
-      <![CDATA[<p>QSL 卡片是业余无线电通信中，用来确认两个电台之间联络或收听的凭证卡片。“QSL” 在业余无线电通信的Q简语中代表“我确认收妥” “给收据” 的意思。当两个业余电台完成一次联络后，双方会通过交换 QSL 卡片来证实这次通信。</p>
-<p>QSL 卡片的尺寸一般为：长]]>
-    </summary>
-    <title>什么是QSL卡片</title>
-    <updated>2026-01-31T13:46:24.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>BI1MXY</name>
-    </author>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="SSTV" scheme="https://bi1mxy.github.io/categories/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/SSTV/"/>
-    <category term="业余无线电" scheme="https://bi1mxy.github.io/tags/%E4%B8%9A%E4%BD%99%E6%97%A0%E7%BA%BF%E7%94%B5/"/>
-    <category term="SSTV" scheme="https://bi1mxy.github.io/tags/SSTV/"/>
-    <content>
-      <![CDATA[<p>当我们成功接收SSTV信号并解码后，将得到的图片（要有一定的解析完整度）上传到相应的网址，就能够获得一张国际空间站SSTV的接收证书，下面我们就来说说具体的操作方法。</p><p>首先进入ARISS SSTV Award的网站<a href="https://ariss.pzk.org.pl/sstv/">https://ariss.pzk.org.pl/sstv/</a></p><p><img src="/2026/01/31/13-%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99SSTV%E8%AF%81%E4%B9%A6/1.jpg" alt="图片"></p><p>然后下拉点击下方的绿色申请按钮“Application form”，就可以进入到申请信息填写界面。</p><p><img src="/2026/01/31/13-%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99SSTV%E8%AF%81%E4%B9%A6/2.jpg" alt="图片"></p><p>需要填写的信息有以下内容：</p><p>1.姓名，并勾选学历：本科及以上，高中及以下，本科及以上在读，高中及以下在读；</p><p>2.呼号，没有呼号的话也可以填写SWL识别号；</p><p>3.电子邮件地址，用于接收电子证书；</p><p>4.选择所在国家；</p><p>5.地址，可以写实际地址，也可以写梅登海德网格信息；</p><p>6.接收日期；</p><p>7.接收时间UTC；</p><p>8.最后上传解码后的图片，图片格式只接受gif、jpg和png格式，大小不超过800KB，像素限制800x800，图片不要做任何修饰（如呼号水印等）。</p><p>点击“upload”上传后，会进入到新的界面，再次点击“I agree”按钮，就可以静等证书啦，我的第二天就收到了。</p><p><img src="/2026/01/31/13-%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99SSTV%E8%AF%81%E4%B9%A6/3.jpg" alt="图片"></p><p>好了，接收到图像的小伙伴们也赶紧去申请自己的证书吧。</p><p>73！</p>]]>
-    </content>
-    <id>https://bi1mxy.github.io/2026/01/31/13-%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99SSTV%E8%AF%81%E4%B9%A6/</id>
-    <link href="https://bi1mxy.github.io/2026/01/31/13-%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99SSTV%E8%AF%81%E4%B9%A6/"/>
-    <published>2026-01-31T13:19:09.000Z</published>
-    <summary>
-      <![CDATA[<p>当我们成功接收SSTV信号并解码后，将得到的图片（要有一定的解析完整度）上传到相应的网址，就能够获得一张国际空间站SSTV的接收证书，下面我们就来说说具体的操作方法。</p>
-<p>首先进入ARISS SSTV Award的网站<a]]>
-    </summary>
-    <title>如何申请国际空间站SSTV证书</title>
-    <updated>2026-01-31T13:19:09.000Z</updated>
   </entry>
 </feed>
